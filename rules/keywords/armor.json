@@ -2,6 +2,6 @@
   "name": "Armor",
   "slug": "armor",
   "type": "Keyword",
-  "description": "Official rulebook text not available from extracted source.",
-  "official_rules_text": "Official rulebook text not available from extracted source."
+  "description": "During the Modify Attack Dice step of the attack sequence, if the defending unit has the Armor X keyword, the defending player may cancel up to X hit results, removing those dice from the Attack Pool.",
+  "official_rules_text": "During the Modify Attack Dice step of the attack sequence, if the defending unit has the Armor X keyword, the defending player may cancel up to X hit results, removing those dice from the Attack Pool."
 }

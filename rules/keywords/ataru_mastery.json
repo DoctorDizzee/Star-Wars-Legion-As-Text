@@ -2,6 +2,6 @@
   "name": "Ataru Mastery",
   "slug": "ataru_mastery",
   "type": "Keyword",
-  "description": "Official rulebook text not available from extracted source.",
-  "official_rules_text": "Official rulebook text not available from extracted source."
+  "description": "A unit with the Ataru Mastery keyword can make up to 2 Attack actions during its Activation. When it attacks, it gains 1 Dodge token after the attack is resolved. When it defends, it gains 1 Aim token after the attack is resolved.",
+  "official_rules_text": "A unit with the Ataru Mastery keyword can make up to 2 Attack actions during its Activation. When it attacks, it gains 1 Dodge token after the attack is resolved. When it defends, it gains 1 Aim token after the attack is resolved."
 }

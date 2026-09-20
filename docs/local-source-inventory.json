@@ -1,0 +1,78 @@
+{
+  "reviewed_on": "2026-09-19",
+  "note": "Local source inventory, not a declaration of the latest published rules. PDFs are not redistributed. Dates for older inventory-only documents follow filenames unless noted.",
+  "documents": [
+    {
+      "filename": "DOC51_SWQ_Rulebook.pdf",
+      "effective_date": "2026-04-21",
+      "scope": "Standard core rules",
+      "pages": 64,
+      "sha256": "cc0fa42b1124c4210fc4058bffe86be2dc76d163b5dc0a114a70b4822885da18",
+      "review_status": "Pages 22-23, 45-48, 62 visually reviewed; page 21 text reviewed. Remaining pages need review."
+    },
+    {
+      "filename": "SWQ_Rulebook_11.24.2025.pdf",
+      "effective_date": "2025-11-24",
+      "scope": "Historical core rules",
+      "pages": 63,
+      "sha256": "d94d04f3426812f13f455d7df65ff868d622b34e55f10f08e1a4fa55b309cf92",
+      "review_status": "Older reference; not applied over April 2026."
+    },
+    {
+      "filename": "SWQ_Rulebook_11.11.2025.pdf",
+      "effective_date": "2025-11-11",
+      "scope": "Historical core rules",
+      "pages": 63,
+      "sha256": "b732367999ed6bc3f594987dd9dc4117e2cba74577ccd0484707911b02c7a4b4",
+      "review_status": "Inventory only."
+    },
+    {
+      "filename": "SW_Legion-Rulebook_04302025.pdf",
+      "effective_date": "2025-04-30",
+      "scope": "Historical core rules",
+      "pages": 63,
+      "sha256": "120c43dda382e808e054042234823c4d93e1e67c6572c03c0a08294de2ae69f9",
+      "review_status": "Inventory only."
+    },
+    {
+      "filename": "SWQ_Errata-Reference_11.11.25.pdf",
+      "effective_date": "2025-11-11",
+      "scope": "Historical points adjustments",
+      "pages": 6,
+      "sha256": "ea951ceae1498a6bdc82fe8a8bc8b654937132ff0e376908fef422d5edfa8bbf",
+      "review_status": "Page 2 visually reviewed. Old/new columns require visual verification; do not apply older points over newer data."
+    },
+    {
+      "filename": "DOC51_TOD_Rulebook.pdf",
+      "effective_date": "2026-04-21",
+      "scope": "Tours of Duty campaign",
+      "pages": 13,
+      "sha256": "797421231e02470ca1fc343281a1cc55f65c20085580857982ebe3b04a01f596",
+      "review_status": "Page 2 visually reviewed; campaign registers and dossiers are distinct from standard army lists."
+    },
+    {
+      "filename": "SWQ_ToursOfDuty_Rulebook_9_29.pdf",
+      "effective_date": "2025-09-29",
+      "scope": "Historical Tours of Duty",
+      "pages": 13,
+      "sha256": "3ef0f963cd75dd703962047d53632acee2d5eaf09064e25bd08840c4a0782266",
+      "review_status": "Inventory only; date established by prior cover inspection."
+    },
+    {
+      "filename": "SWQ_ToursOfDuty_Cards.pdf",
+      "effective_date": null,
+      "scope": "Tours of Duty cards v1.0",
+      "pages": 11,
+      "sha256": "0d1b13011e476eb4a04e2628933ee6e25c14221414adc6610febdfd382371747",
+      "review_status": "Page 1 visually reviewed. Card bodies are images: text extraction only returns footers; full transcription remains pending."
+    },
+    {
+      "filename": "New_Dice_Concept_SWL.pdf",
+      "effective_date": null,
+      "scope": "Unverified dice design document",
+      "pages": 3,
+      "sha256": "0d41b3a099f15f86ce345e64b5601d81f1767da8c46ca2debe47c93f721e7e11",
+      "review_status": "Page 1 visually reviewed; no verified official provenance. Do not replace standard dice probabilities from this document."
+    }
+  ]
+}

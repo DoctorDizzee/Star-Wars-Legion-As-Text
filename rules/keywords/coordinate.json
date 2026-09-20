@@ -2,6 +2,6 @@
   "name": "Coordinate",
   "slug": "coordinate",
   "type": "Keyword",
-  "description": "Official rulebook text not available from extracted source.",
-  "official_rules_text": "Official rulebook text not available from extracted source."
+  "description": "After a unit with the Coordinate keyword is issued an Order, it may issue an Order to an allied unit within range 1 that has the unit name or unit type specified. A unit that has 1 or more unit names or unit types listed can only choose 1 of these listed unit names or unit types to issue an Order to using the Coordinate keyword. If a unit already has the Coordinate keyword and gains another instance of the keyword, the unit may choose which targets to issue an Order to from the multiple instances of the keyword; it does not issue 2 Orders.",
+  "official_rules_text": "After a unit with the Coordinate keyword is issued an Order, it may issue an Order to an allied unit within range 1 that has the unit name or unit type specified. A unit that has 1 or more unit names or unit types listed can only choose 1 of these listed unit names or unit types to issue an Order to using the Coordinate keyword. If a unit already has the Coordinate keyword and gains another instance of the keyword, the unit may choose which targets to issue an Order to from the multiple instances of the keyword; it does not issue 2 Orders."
 }

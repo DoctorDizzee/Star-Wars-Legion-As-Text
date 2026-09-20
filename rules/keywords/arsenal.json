@@ -2,6 +2,6 @@
   "name": "Arsenal",
   "slug": "arsenal",
   "type": "Keyword",
-  "description": "Official rulebook text not available from extracted source.",
-  "official_rules_text": "Official rulebook text not available from extracted source."
+  "description": "A unit with the Arsenal X keyword can contribute X weapons to Attack Pools during the Form Attack Pool step. Each weapon or combination of weapons may form a new Attack Pool, but each weapon may only be added to 1 Attack Pool.",
+  "official_rules_text": "A unit with the Arsenal X keyword can contribute X weapons to Attack Pools during the Form Attack Pool step. Each weapon or combination of weapons may form a new Attack Pool, but each weapon may only be added to 1 Attack Pool."
 }

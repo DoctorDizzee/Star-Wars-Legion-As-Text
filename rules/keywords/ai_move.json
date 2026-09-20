@@ -2,6 +2,6 @@
   "name": "Ai Move",
   "slug": "ai_move",
   "type": "Keyword",
-  "description": "Official rulebook text not available from extracted source.",
-  "official_rules_text": "Official rulebook text not available from extracted source."
+  "description": "When a unit that has the AI keyword starts its Make Actions step, it must make 1 of the actions listed in its AI keyword if it does not have a faceup Order token and if 1 of the following conditions are met: the unit is Suppressed but not Panicked; the unit has a Vehicle Damage token; or the unit is a Vehicle unit and half or more of the miniatures it started the game with have been defeated. If the unit with the AI keyword cannot make any of its listed actions, it makes 1 fewer action during its Make Actions step.",
+  "official_rules_text": "When a unit that has the AI keyword starts its Make Actions step, it must make 1 of the actions listed in its AI keyword if it does not have a faceup Order token and if 1 of the following conditions are met: the unit is Suppressed but not Panicked; the unit has a Vehicle Damage token; or the unit is a Vehicle unit and half or more of the miniatures it started the game with have been defeated. If the unit with the AI keyword cannot make any of its listed actions, it makes 1 fewer action during its Make Actions step."
 }

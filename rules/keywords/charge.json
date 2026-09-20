@@ -2,6 +2,6 @@
   "name": "Charge",
   "slug": "charge",
   "type": "Keyword",
-  "description": "Official rulebook text not available from extracted source.",
-  "official_rules_text": "Official rulebook text not available from extracted source."
+  "description": "After a unit that has the Charge keyword makes a Move action during its Activation that brings it into base contact with an enemy miniature to start a Melee, it may make a free Attack action against that unit using only Melee weapons.",
+  "official_rules_text": "After a unit that has the Charge keyword makes a Move action during its Activation that brings it into base contact with an enemy miniature to start a Melee, it may make a free Attack action against that unit using only Melee weapons."
 }

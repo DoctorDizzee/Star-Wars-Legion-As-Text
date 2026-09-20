@@ -2,6 +2,6 @@
   "name": "Calculate Odds",
   "slug": "calculate_odds",
   "type": "Keyword",
-  "description": "Official rulebook text not available from extracted source.",
-  "official_rules_text": "Official rulebook text not available from extracted source."
+  "description": "As a Card action, a unit with the Calculate Odds keyword can choose an allied Trooper unit within range 2 and in LOS to gain 1 Aim token, 1 Dodge token, and 1 Suppression token.",
+  "official_rules_text": "As a Card action, a unit with the Calculate Odds keyword can choose an allied Trooper unit within range 2 and in LOS to gain 1 Aim token, 1 Dodge token, and 1 Suppression token."
 }

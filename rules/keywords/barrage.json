@@ -2,6 +2,6 @@
   "name": "Barrage",
   "slug": "barrage",
   "type": "Keyword",
-  "description": "Official rulebook text not available from extracted source.",
-  "official_rules_text": "Official rulebook text not available from extracted source."
+  "description": "If a unit has the Barrage keyword, it may make 2 Attack actions during its Activation instead of 1 if it does not use the Arsenal keyword during that Activation.",
+  "official_rules_text": "If a unit has the Barrage keyword, it may make 2 Attack actions during its Activation instead of 1 if it does not use the Arsenal keyword during that Activation."
 }

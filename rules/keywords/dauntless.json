@@ -2,6 +2,6 @@
   "name": "Dauntless",
   "slug": "dauntless",
   "type": "Keyword",
-  "description": "Official rulebook text not available from extracted source.",
-  "official_rules_text": "Official rulebook text not available from extracted source."
+  "description": "After a non-Droid Trooper unit with the Dauntless keyword Rallies and is Suppressed but not Panicked, at the start of its Make Action step, it may gain 1 Suppression token to make a free Move action. A unit with the Dauntless keyword may not be affected by the Compel keyword.",
+  "official_rules_text": "After a non-Droid Trooper unit with the Dauntless keyword Rallies and is Suppressed but not Panicked, at the start of its Make Action step, it may gain 1 Suppression token to make a free Move action. A unit with the Dauntless keyword may not be affected by the Compel keyword."
 }

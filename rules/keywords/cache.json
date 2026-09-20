@@ -1,0 +1,7 @@
+{
+  "name": "Cache",
+  "slug": "cache",
+  "type": "Keyword",
+  "description": "During Setup, a unit with an equipped Upgrade Card that has the Cache keyword places the listed token(s) on the card with the Cache keyword. The unit may spend those tokens, even if any miniatures added to the unit with that card are defeated.",
+  "official_rules_text": "During Setup, a unit with an equipped Upgrade Card that has the Cache keyword places the listed token(s) on the card with the Cache keyword. The unit may spend those tokens, even if any miniatures added to the unit with that card are defeated."
+}

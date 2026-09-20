@@ -2,6 +2,6 @@
   "name": "Climbing Vehicle",
   "slug": "climbing_vehicle",
   "type": "Keyword",
-  "description": "Official rulebook text not available from extracted source.",
-  "official_rules_text": "Official rulebook text not available from extracted source."
+  "description": "A unit with the Climbing Vehicle keyword can make Climb moves and is treated as a Trooper unit for the purposes of Climbing.",
+  "official_rules_text": "A unit with the Climbing Vehicle keyword can make Climb moves and is treated as a Trooper unit for the purposes of Climbing."
 }

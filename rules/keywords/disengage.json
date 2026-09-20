@@ -2,6 +2,6 @@
   "name": "Disengage",
   "slug": "disengage",
   "type": "Keyword",
-  "description": "Official rulebook text not available from extracted source.",
-  "official_rules_text": "Official rulebook text not available from extracted source."
+  "description": "A Trooper unit with the Disengage keyword can make Moves as normal while it is Engaged with a single enemy unit.",
+  "official_rules_text": "A Trooper unit with the Disengage keyword can make Moves as normal while it is Engaged with a single enemy unit."
 }

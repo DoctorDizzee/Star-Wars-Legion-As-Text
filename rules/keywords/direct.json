@@ -2,6 +2,6 @@
   "name": "Direct",
   "slug": "direct",
   "type": "Keyword",
-  "description": "Official rulebook text not available from extracted source.",
-  "official_rules_text": "Official rulebook text not available from extracted source."
+  "description": "During the Issue Orders step of the Command Phase, a unit with the Direct keyword may issue an Order to an allied unit within range 2 that has the unit name or unit type specified.",
+  "official_rules_text": "During the Issue Orders step of the Command Phase, a unit with the Direct keyword may issue an Order to an allied unit within range 2 that has the unit name or unit type specified."
 }

@@ -24,3 +24,42 @@ Both `official_rules_text` and `description` contain the cleaned text. Icon name
 ## Version scope
 
 Older local references include the November 2025 core rulebooks and errata. Tours of Duty has its own rulebooks and must not be mixed into standard play without explicitly selecting that mode. This review does not replace newer compiled or website-derived reference data with an older local PDF. The canonical keyword corrections are separate from the existing uncommitted catalog sync.
+
+## Second review: attack, order, and activation keywords
+
+Visually verified pages 45-48. Replaced 21 placeholder records and added the missing Cache record. Parameterized keyword names/slugs are preserved for compatibility; X and listed actions/types come from the unit or upgrade card. The four AI variants share the complete generic AI rule, with each variant retaining its own action identifier.
+
+- `rules/keywords/agile.json`: p. 46.
+- `rules/keywords/armor.json`: p. 46.
+- `rules/keywords/arsenal.json`: p. 46.
+- `rules/keywords/ataru_mastery.json`: p. 46.
+- `rules/keywords/barrage.json`: p. 46.
+- `rules/keywords/block.json`: p. 46.
+- `rules/keywords/calculate_odds.json`: p. 47.
+- `rules/keywords/charge.json`: p. 47.
+- `rules/keywords/climbing_vehicle.json`: p. 47.
+- `rules/keywords/compel.json`: p. 47.
+- `rules/keywords/coordinate.json`: p. 47.
+- `rules/keywords/cover.json`: p. 48.
+- `rules/keywords/danger_sense.json`: p. 48.
+- `rules/keywords/dauntless.json`: p. 48.
+- `rules/keywords/defend.json`: p. 48.
+- `rules/keywords/direct.json`: p. 48.
+- `rules/keywords/disengage.json`: p. 48.
+- `rules/keywords/cache.json`: p. 47.
+- `rules/keywords/ai_attack.json`: p. 46.
+- `rules/keywords/ai_dodge.json`: p. 46.
+- `rules/keywords/ai_dodge_move.json`: p. 46.
+- `rules/keywords/ai_move.json`: p. 46.
+
+Block's defense-surge/block icons are expanded into words. Printed optional language is retained, including Armor. These records describe this dated rulebook, not a claim that this is the latest online edition.
+
+### Implementation implications (not implemented by this data correction)
+
+- AI is conditional on both no faceup order and one of the listed suppression/damage/casualty conditions. Lack of an order alone is insufficient in this edition. An impossible compulsory action costs one action.
+- Charge requires a move that starts melee and targets that enemy with melee weapons.
+- Cache explicitly survives the loss of the miniature supplied by its upgrade. General card-owner death logic must preserve this exception.
+- Danger Sense includes an optional suppression-retention decision, separate from its extra defense dice.
+- Coordinate allows one order, not one per instance. Direct and Coordinate have different timing and range.
+- Appendix E (p. 45) orders cover before Dodge, attack modification after Dodge, and suppression before choosing the next attack pool. Preserve those timing windows for optional effects and multiplayer decisions.
+- Counterpart (p. 47) has special wound redirection: the last non-Counterpart miniature cannot be defeated while an undefeated Counterpart can receive that wound. Losing a Counterpart removes its card effects. This needs a dedicated casualty rule, not a blanket leader-last shortcut.

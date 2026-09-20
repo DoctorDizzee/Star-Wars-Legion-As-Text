@@ -2,6 +2,6 @@
   "name": "Danger Sense",
   "slug": "danger_sense",
   "type": "Keyword",
-  "description": "Official rulebook text not available from extracted source.",
-  "official_rules_text": "Official rulebook text not available from extracted source."
+  "description": "When a unit with the Danger Sense X keyword would remove any number of its Suppression tokens, it may choose to not remove up to X tokens, including 0. While a unit with the Danger Sense X keyword defends against an attack, it rolls 1 extra defense die during the Roll Defense Dice step for each Suppression token it has, up to X additional dice.",
+  "official_rules_text": "When a unit with the Danger Sense X keyword would remove any number of its Suppression tokens, it may choose to not remove up to X tokens, including 0. While a unit with the Danger Sense X keyword defends against an attack, it rolls 1 extra defense die during the Roll Defense Dice step for each Suppression token it has, up to X additional dice."
 }

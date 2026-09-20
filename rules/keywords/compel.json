@@ -2,6 +2,6 @@
   "name": "Compel",
   "slug": "compel",
   "type": "Keyword",
-  "description": "Official rulebook text not available from extracted source.",
-  "official_rules_text": "Official rulebook text not available from extracted source."
+  "description": "After another allied non-Droid Trooper unit of the matching Rank or unit type, if specified, within range 2 of an allied unit with the Compel keyword Rallies and is Suppressed but not Panicked, at the start of its Make Actions step, it may gain 1 Suppression token to make a free Move action.",
+  "official_rules_text": "After another allied non-Droid Trooper unit of the matching Rank or unit type, if specified, within range 2 of an allied unit with the Compel keyword Rallies and is Suppressed but not Panicked, at the start of its Make Actions step, it may gain 1 Suppression token to make a free Move action."
 }

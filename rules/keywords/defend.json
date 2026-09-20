@@ -2,6 +2,6 @@
   "name": "Defend",
   "slug": "defend",
   "type": "Keyword",
-  "description": "Official rulebook text not available from extracted source.",
-  "official_rules_text": "Official rulebook text not available from extracted source."
+  "description": "After a unit with the Defend X keyword is issued an Order, it gains X Dodge tokens.",
+  "official_rules_text": "After a unit with the Defend X keyword is issued an Order, it gains X Dodge tokens."
 }
