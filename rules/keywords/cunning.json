@@ -2,6 +2,6 @@
   "name": "Cunning",
   "slug": "cunning",
   "type": "Keyword",
-  "description": "Official rulebook text not available from extracted source.",
-  "official_rules_text": "Official rulebook text not available from extracted source."
+  "description": "When determining priority during the Command Phase, if a player reveals a Commander or Operative specific Command Card that belongs to a unit with the Cunning keyword and there would be a tie for priority, treat that Command Card as having 1 fewer pip, to a minimum of 0. If both players reveal a specific Commander or Operative Command Card that belongs to a unit with the Cunning keyword, there is still a tie for priority.",
+  "official_rules_text": "When determining priority during the Command Phase, if a player reveals a Commander or Operative specific Command Card that belongs to a unit with the Cunning keyword and there would be a tie for priority, treat that Command Card as having 1 fewer pip, to a minimum of 0. If both players reveal a specific Commander or Operative Command Card that belongs to a unit with the Cunning keyword, there is still a tie for priority."
 }
