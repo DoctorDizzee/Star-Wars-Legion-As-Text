@@ -752,7 +752,7 @@ Choose one Battalion trait, one Jedi Knight trait, and one Veteran trait. Reveal
 
 ### Special rules and source checks
 
-Unseen Saboteur has no force-level copy cap. Three listed vehicle choices can switch to Rebel, with a cap of one each. Allies cannot borrow courage for panic. Undisciplined gives two unordered units of different ranks a rank-dependent benefit. Source discrepancy for review: Legion Helper lists Operatives for Field Commander and order proximity, while the Tabletop Admiral snapshot lists Corps. Check the official document before applying either version.
+Unseen Saboteur has no force-level copy cap. Three listed vehicle choices can switch to Rebel, with a cap of one each. Allies cannot borrow courage for panic. Undisciplined gives two unordered units of different ranks a rank-dependent benefit. All allied Operatives gain Field Commander. An allied unit must be within range 1 of an allied Operative to receive an order from another unit. A unit can still issue an order to itself outside that range.
 
 **Force-tagged upgrades** · None tagged in the reference feed.
 
