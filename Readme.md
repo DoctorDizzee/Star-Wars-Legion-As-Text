@@ -1,5 +1,10 @@
 # Star Wars Legion Unit Data (2.5 Live Dataset)
 
+## Battle Forces
+
+See the [Battle Force index](rules/battle_forces.md) for the December 2026 rosters and rank limits. The [JSON reference](data/reference/battle_forces.json) supports automated lookup.
+
+
 ## Purpose
 This repository provides **machine-readable data** for Star Wars: Legion (post-2.5 rules update), including:
 
