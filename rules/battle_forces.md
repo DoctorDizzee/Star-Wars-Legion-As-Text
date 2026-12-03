@@ -6,6 +6,8 @@ Rules effective December 1, 2026. Roster snapshot from Tabletop Admiral 2026.12.
 
 Listed points are base costs. An asterisk identifies roster entries with additional conditions. See the linked rules for force-specific restrictions and adjustments.
 
+Force-tagged card lists reflect explicit tags in Legion Helper 12.01.2026. General faction cards, card-level restrictions, and complete list legality require a separate check.
+
 ## Index
 
 - [Imperial Remnant](#imperial-remnant)
@@ -58,6 +60,14 @@ Listed points are base costs. An asterisk identifies roster entries with additio
 | Imperial Agent (Bringing Order to the Galaxy) | Heavy | 50 |
 | Imperial Officer (Ruthless Efficiency) | Commander | 55 |
 
+### Special rules and source checks
+
+Nominated commanders have a range-2 order limit. Undeployed units and units outside range 2 of every friendly commander gain an Independent choice of aim or dodge. A unit checking panic can borrow courage only from within range 2.
+
+**Force-tagged upgrades** · None tagged in the reference feed.
+
+**Force-tagged command cards** · None tagged in the reference feed.
+
 ## Mandalorian Clans
 
 [Battle Force rules](https://legion.takras.net/bf_mandalorians/)
@@ -99,6 +109,14 @@ Options include Clan Wren, Children of the Watch, Clan Kryze, Clan Saxon, Unaffi
 | Ursa Wren (Leader of Clan Wren) | Commander | 75 |
 | Super Commandos | Corps | 92 |
 
+### Special rules and source checks
+
+Mercenaries count toward rank minimums. Each unit must share an affiliation with at least one of the army’s commanders or operatives. Choose Light or Dark during setup. A single shared commander and operative affiliation can unlock clan benefits. Check the linked rules for the affiliation-specific effects.
+
+**Force-tagged upgrades** · The Darksaber
+
+**Force-tagged command cards** · Aerial Assault, We Are Mandalorians, Weapons Are Our Religion
+
 ## Shadow Collective
 
 [Battle Force rules](https://legion.takras.net/bf_shadow_collective/)
@@ -134,6 +152,14 @@ Options include Clan Wren, Children of the Watch, Clan Kryze, Clan Saxon, Unaffi
 | WLO-5 Speeder Tank | Support | 117 |
 | Savage Opress (Maul's Enforcer) | Heavy | 90 |
 
+### Special rules and source checks
+
+A unit with Transport can issue an order to its passengers across affiliation boundaries.
+
+**Force-tagged upgrades** · None tagged in the reference feed.
+
+**Force-tagged command cards** · His Eminence, Seize What Power We Can, Witch Magick
+
 ## Stormtrooper Battalion
 
 [Battle Force rules](https://legion.takras.net/bf_stormtrooper_battalion/)
@@ -163,6 +189,18 @@ Options include Clan Wren, Children of the Watch, Clan Kryze, Clan Saxon, Unaffi
 | Imperial Agent (Bringing Order to the Galaxy) | Heavy | 50 |
 | Imperial Officer (Ruthless Efficiency) | Commander | 55 |
 | Imperial Probe Droid * | Corps | 35 |
+
+### Special rules and source checks
+
+Non-unique commanders and operatives receive Target 2 and gain a surge when ordered.
+
+**Force-tagged upgrades** · None tagged in the reference feed.
+
+**Force-tagged command cards** · None tagged in the reference feed.
+
+### Conditional roster entries
+
+- **Imperial Probe Droid** — excluded from the rank maximum. up to 1 per qualifying Corps unit.
 
 ## Separatist Invasion
 
@@ -195,6 +233,14 @@ Options include Clan Wren, Children of the Watch, Clan Kryze, Clan Saxon, Unaffi
 | IG-100 MagnaGuard | Corps | 72 |
 | General Grievous (Wheel Bike Warlord) | Commander | 150 |
 
+### Special rules and source checks
+
+Field Commander is unavailable in this force.
+
+**Force-tagged upgrades** · None tagged in the reference feed.
+
+**Force-tagged command cards** · AI Coordination, Unrelenting Assault, Unstoppable Advance
+
 ## 212th Attack Battalion
 
 [Battle Force rules](https://legion.takras.net/bf_212th_attack_battalion/)
@@ -223,6 +269,14 @@ Options include Clan Wren, Children of the Watch, Clan Kryze, Clan Saxon, Unaffi
 | Clone Trooper Marksmen | Operative | 50 |
 | Obi-Wan Kenobi (Mounted Jedi General) | Commander | 140 |
 | Obi-Wan Kenobi (Mounted Jedi General) | Commander | 140 |
+
+### Special rules and source checks
+
+Vehicles outside the Commander and Operative ranks can share one eligible token per attack or defense from a friendly source within range 2 and line of sight. Eligible vehicles can lend aim, dodge, or surge. Clone troopers can lend aim or dodge.
+
+**Force-tagged upgrades** · None tagged in the reference feed.
+
+**Force-tagged command cards** · Flexible Strategy, Recon Division, Sneak Attack
 
 ## Echo Base Defenders
 
@@ -259,6 +313,14 @@ Options include Clan Wren, Children of the Watch, Clan Kryze, Clan Saxon, Unaffi
 | Luke Skywalker (Commander Skywalker) | Commander | 110 |
 | Han Solo (Reluctant Hero) | Heavy | 96 |
 
+### Special rules and source checks
+
+Field Commander is unavailable in this force.
+
+**Force-tagged upgrades** · None tagged in the reference feed.
+
+**Force-tagged command cards** · Courage of the Rebellion, Delaying Tactics, Hold at Any Cost
+
 ## The Ohnaka Gang
 
 [Battle Force rules](https://legion.takras.net/bf_the_ohnaka_gang/)
@@ -279,6 +341,14 @@ Options include Clan Wren, Children of the Watch, Clan Kryze, Clan Saxon, Unaffi
 | Hondo Ohnaka (Trustworthy Compatriot) | Heavy | 85 |
 | Weequay Pirates | Operative | 40 |
 | WLO-5 Speeder Tank | Support | 117 |
+
+### Special rules and source checks
+
+Every WLO-5 must transport Weequay Pirates. Hondo can deploy from a friendly WLO-5 with a speed-1 move. Nearby allies can use his courage within range 3, and troops gain the Relentless version of Eyes on the Prize.
+
+**Force-tagged upgrades** · None tagged in the reference feed.
+
+**Force-tagged command cards** · I Smell Profit, Insolence?! We are Pirates!, Speak Softly and Drive a
 
 ## Rapid Interdiction Force
 
@@ -312,6 +382,14 @@ Options include Clan Wren, Children of the Watch, Clan Kryze, Clan Saxon, Unaffi
 | TSMEU-6 Wheel Bikes | Corps | 90 |
 | Geonosian Warriors (Geonosian Engineers) | Operative | 55 |
 | Admiral Trench (Fleet Commander) | Commander | 85 |
+
+### Special rules and source checks
+
+Heavy Droid Troopers and vehicles can gain Advantage tokens at the first Command Phase, from a third move, and during the Command Phase based on relative pip counts. A unit can spend the token when it starts activating. BX-Series Commando Droids count as Corps for list building and battle cards and gain Infiltrate.
+
+**Force-tagged upgrades** · None tagged in the reference feed.
+
+**Force-tagged command cards** · None tagged in the reference feed.
 
 ## 501st Legion
 
@@ -347,6 +425,14 @@ Options include Clan Wren, Children of the Watch, Clan Kryze, Clan Saxon, Unaffi
 | Clone Trooper Marksmen | Operative | 50 |
 | Anakin Skywalker (Mounted Jedi General) | Heavy | 110 |
 
+### Special rules and source checks
+
+The force belongs to the Galactic Republic and has its own unit and command-card options. The linked rules identify the separate card pack.
+
+**Force-tagged upgrades** · None tagged in the reference feed.
+
+**Force-tagged command cards** · Lead from the Front, Leaders of the 501st, Tactical Planning
+
 ## Blizzard Force
 
 [Battle Force rules](https://legion.takras.net/bf_blizzard_force/)
@@ -375,6 +461,14 @@ Options include Clan Wren, Children of the Watch, Clan Kryze, Clan Saxon, Unaffi
 | Stormtroopers (Heavy Response Unit) | Operative | 36 |
 | Imperial Officer (Ruthless Efficiency) | Commander | 55 |
 | Imperial Probe Droid | Corps | 35 |
+
+### Special rules and source checks
+
+Field Commander is unavailable. Imperial Probe Droids lose Detachment.
+
+**Force-tagged upgrades** · None tagged in the reference feed.
+
+**Force-tagged command cards** · Debark for Ground Assault, Overwhelming Barrage, Unrelenting Fire
 
 ## Bright Tree Village
 
@@ -414,6 +508,14 @@ Options include Clan Wren, Children of the Watch, Clan Kryze, Clan Saxon, Unaffi
 | Logray (Superstitious Shaman) | Commander | 45 |
 | Logray (Superstitious Shaman) | Commander | 45 |
 
+### Special rules and source checks
+
+Ewoks clear one fewer suppression during end-phase token removal. Rebel commanders gain Allies of Convenience.
+
+**Force-tagged upgrades** · None tagged in the reference feed.
+
+**Force-tagged command cards** · Arboreal Assault, For the Tribe, Hiding in Plain Sight, Log Traps
+
 ## Tempest Force
 
 [Battle Force rules](https://legion.takras.net/bf_tempest_force/)
@@ -443,6 +545,18 @@ Options include Clan Wren, Children of the Watch, Clan Kryze, Clan Saxon, Unaffi
 | Imperial Officer (Ruthless Efficiency) | Commander | 55 |
 | Imperial Probe Droid * | Corps | 35 |
 
+### Special rules and source checks
+
+Vehicles gain Scout 2. A unit outside range 3 of a friendly commander clears one fewer suppression unless equipped with a Comms upgrade. Setup can reserve an eligible Special Forces or Support unit for placement instead of its first activation. Check the linked rules for placement requirements.
+
+**Force-tagged upgrades** · None tagged in the reference feed.
+
+**Force-tagged command cards** · Armored Cavalry, Constantly Alert, Drive Them Out, Gunner, Infantry!, Squadron, On Me, We Need Reinforcements
+
+### Conditional roster entries
+
+- **Imperial Probe Droid** — excluded from the rank maximum. up to 1 per qualifying Corps unit.
+
 ## Experimental Droids
 
 [Battle Force rules](https://legion.takras.net/bf_experimental_droids/)
@@ -468,6 +582,14 @@ Options include Clan Wren, Children of the Watch, Clan Kryze, Clan Saxon, Unaffi
 | Kalani (Super Tactical Droid) | Commander | 85 |
 | Persuader-class Tank Droid (Prototype Tank Droid) | Support | 130 |
 | IG-100 MagnaGuard (Prototype Assassin Droids) | Operative | 56 |
+
+### Special rules and source checks
+
+A selected commander supplies three Advantage tokens each Activation Phase. Nearby AI Corps, Special Forces, and Support units can spend from that pool for a speed, token, attack-dice, or suppression benefit.
+
+**Force-tagged upgrades** · None tagged in the reference feed.
+
+**Force-tagged command cards** · None tagged in the reference feed.
 
 ## Wookiee War Grove
 
@@ -496,6 +618,14 @@ Options include Clan Wren, Children of the Watch, Clan Kryze, Clan Saxon, Unaffi
 | Wookiee Warriors (Treetop Defenders) | Operative | 69 |
 | Wookiee Warriors (Fearsome Guardians) | Corps | 72 |
 | Raddaugh Gnasp Fluttercraft (Attack Craft) | Special Forces | 62 |
+
+### Special rules and source checks
+
+Tenacity costs zero on Wookiee Warriors (Treetop Defenders). Friendly Raddaugh Gnasp Fluttercraft gain Transport.
+
+**Force-tagged upgrades** · War Grove Battle Shield Wookiee, War Grove Bowcaster Wookiee, War Grove Gnasp Bombardier, War Grove Gnasp Gunner, War Grove Long Gun Wookiee, Wookiee Battle Cries, Wookiee Chieftain
+
+**Force-tagged command cards** · Crashing Counterattack, Ferocious Leadership, Relentless Resistance
 
 ## 224th Armored Division
 
@@ -526,6 +656,14 @@ Options include Clan Wren, Children of the Watch, Clan Kryze, Clan Saxon, Unaffi
 | Wet-Weather Gear Stormtroopers | Special Forces | 50 |
 | Imperial Mudtroopers | Operative | 46 |
 | Stormtrooper Riot Squad (Trench Busters) | Corps | 50 |
+
+### Special rules and source checks
+
+The force allows one additional copy each of Academy Trained, Defend in Depth, Platoon Commander, and Tip of the Spear. Two trench markers provide heavy cover to qualifying troopers in allied territory. Up to two selected trooper units also gain a deployment benefit tied to the trenches.
+
+**Force-tagged upgrades** · Frontal Assault
+
+**Force-tagged command cards** · Creeping Barrage, In the Trenches, Over the Top
 
 ## Custom Clone Battalion
 
@@ -562,6 +700,26 @@ Options include Assault, Garrison, Scout, Decisive, Patient, Wise, Armored Suppo
 | Jedi Knight (Keeper of the Peace) | Heavy | 72 |
 | Clone Trooper Marksmen | Operative | 50 |
 
+### Special rules and source checks
+
+Choose one Battalion trait, one Jedi Knight trait, and one Veteran trait. Revealing Ambush, Push, or Assault activates At the Ready for the round. Traits can alter the available roster and rank counts.
+
+**Force-tagged upgrades** · None tagged in the reference feed.
+
+**Force-tagged command cards** · None tagged in the reference feed.
+
+### Conditional roster entries
+
+- **BARC Speeder** — unlocked by Scout or Elite Repulsor Crews.
+- **BARC Speeder** — unlocked by Scout or Elite Repulsor Crews.
+- **Saber-class Tank** — unlocked by Armored Support.
+- **ARC Troopers** — unlocked by Assault or Superior ARC Training.
+- **LAAT/le Patrol Transport** — unlocked by Scout or Elite Repulsor Crews.
+- **Clone Commandos** — unlocked by Hand Picked.
+- **Clone Commandos (DS) (Delta Squad)** — unlocked by Hand Picked.
+- **ARC Troopers (Strike Team)** — unlocked by Assault or Superior ARC Training.
+- **ARF Troopers** — unlocked by Garrison or Forward Observers.
+
 ## Irregulars
 
 [Battle Force rules](https://legion.takras.net/bf_irregulars/)
@@ -591,3 +749,17 @@ Options include Assault, Garrison, Scout, Decisive, Patient, Wise, Armored Suppo
 | Rebel Agent (Defender of Democracy) | Heavy | 50 |
 | WLO-5 Speeder Tank * | Support | 117 |
 | Guerilla Troopers | Corps | 60 |
+
+### Special rules and source checks
+
+Unseen Saboteur has no force-level copy cap. Three listed vehicle choices can switch to Rebel, with a cap of one each. Allies cannot borrow courage for panic. Undisciplined gives two unordered units of different ranks a rank-dependent benefit. Source discrepancy for review: Legion Helper lists Operatives for Field Commander and order proximity, while the Tabletop Admiral snapshot lists Corps. Check the official document before applying either version.
+
+**Force-tagged upgrades** · None tagged in the reference feed.
+
+**Force-tagged command cards** · None tagged in the reference feed.
+
+### Conditional roster entries
+
+- **TX-225 GAVw Occupier Tank** — uses force-specific profile substitutions in the JSON.
+- **LAAT/le Patrol Transport** — uses force-specific profile substitutions in the JSON.
+- **WLO-5 Speeder Tank** — uses force-specific profile substitutions in the JSON.
