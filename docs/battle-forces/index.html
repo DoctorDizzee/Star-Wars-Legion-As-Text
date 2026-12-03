@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Legion Battle Force Index</title>
+<style>
+:root{color-scheme:dark;font:16px system-ui;color:#eef2ed;background:#111816}*{box-sizing:border-box}body{margin:0}main{max-width:75rem;margin:auto;padding:clamp(1.2rem,5vw,4rem)}header{border-bottom:1px solid #485950;padding-bottom:2rem;margin-bottom:2rem}h1{font-size:clamp(2.6rem,7vw,5.4rem);line-height:1;letter-spacing:-.07em;margin:.5rem 0 1rem}h2{font-size:1.3rem}a{color:#c4eda8;text-underline-offset:.2em}p,li{line-height:1.6}.label,small{color:#b3c7bc}.links{display:flex;gap:1.25rem;flex-wrap:wrap}input{display:block;width:min(100%,32rem);margin:.5rem 0 1rem;padding:.8rem;font:inherit;background:#1a2621;color:inherit;border:1px solid #6a8073;border-radius:.3rem}article{background:#1a2621;border:1px solid #42594b;padding:1rem 1.2rem;margin-bottom:.75rem;border-radius:.4rem}summary{cursor:pointer;font-weight:700}summary small{font-weight:400;margin-left:.5rem}table{border-collapse:collapse;width:100%;text-align:left;margin:1rem 0}td,th{border-bottom:1px solid #42594b;padding:.6rem .3rem}td:last-child,th:last-child{text-align:right}.table{overflow:auto}
+</style>
+<main>
+<header>
+<p class="label">Community data reference</p>
+<h1>Legion Battle Force Index</h1>
+<p id="version" aria-live="polite">Loading the roster reference…</p>
+<nav class="links" aria-label="Data and contributions">
+<a href="battle_forces.json" download>Download JSON</a>
+<a href="https://github.com/DoctorDizzee/Star-Wars-Legion-As-Text">GitHub repository</a>
+<a href="https://www.atomicmassgames.com/swlegiondocs/">Official rules</a>
+</nav>
+</header>
+<label for="filter">Find a Battle Force or unit</label>
+<input id="filter" type="search" autocomplete="off" placeholder="Try Irregulars or Wookiee">
+<p id="count" class="label" aria-live="polite"></p>
+<section id="results" aria-label="Battle Force rosters"></section>
+</main>
+<script>
+const results = document.querySelector('#results');
+const filter = document.querySelector('#filter');
+function element(tag, text, parent) {
+  const node = document.createElement(tag);
+  if (text != null) node.textContent = text;
+  if (parent) parent.append(node);
+  return node;
+}
+function table(parent, headers, rows) {
+  const container = element('div', null, parent);
+  container.className = 'table';
+  const table = element('table', null, container);
+  const heading = element('tr', null, element('thead', null, table));
+  headers.forEach(label => element('th', label, heading).scope = 'col');
+  const body = element('tbody', null, table);
+  for (const cells of rows) {
+    const row = element('tr', null, body);
+    cells.forEach(value => element('td', value, row));
+  }
+}
+async function start() {
+  const response = await fetch('battle_forces.json');
+  if (!response.ok) throw Error('Roster file unavailable');
+  const data = await response.json();
+  document.querySelector('#version').textContent = 'Rules ' + data.rulesVersion + ' · Roster feed ' + data.rosterVersion;
+  function render() {
+    const query = filter.value.trim().toLowerCase();
+    results.replaceChildren();
+    const visible = data.battleForces.filter(force => force.name.toLowerCase().includes(query)
+      || force.roster.some(card => card.name.toLowerCase().includes(query)));
+    document.querySelector('#count').textContent = visible.length + ' Battle Forces';
+    for (const force of visible) {
+      const details = element('details', null, element('article', null, results));
+      const title = element('summary', force.name, details);
+      element('small', force.roster.length + ' roster entries', title);
+      const rules = element('a', 'Read Battle Force rules', element('p', null, details));
+      rules.href = force.rulesUrl;
+      table(details, ['Unit', 'Battle Force rank', 'Base points'], force.roster.map(card => [
+        card.name + (Object.keys(card.conditions).length ? ' *' : ''), card.rank, card.basePoints
+      ]));
+      if (force.roster.some(card => Object.keys(card.conditions).length)) {
+        element('p', '* See the rules and JSON for this entry’s roster conditions.', details);
+      }
+      for (const [mode, requirements] of Object.entries(force.rankRequirements)) {
+        element('h2', mode === 'standard' ? 'Standard rank limits' : 'Recon rank limits', details);
+        const limits = requirements.tiers.map(({tier, minimum, maximum}) =>
+          [data.rankByTier[tier] ?? tier, minimum ?? '—', maximum ?? '—']);
+        for (const limit of requirements.combined ?? []) {
+          limits.push([(limit.tiers ?? []).map(tier => data.rankByTier[tier] ?? tier).join(' + '),
+            limit.minimum ?? '—', limit.maximum ?? '—']);
+        }
+        table(details, ['Rank', 'Min', 'Max'], limits);
+      }
+    }
+  }
+  filter.addEventListener('input', render);
+  render();
+}
+start().catch(() => {
+  document.querySelector('#version').textContent = 'The roster could not load. Open this page on a web server with the JSON file beside it.';
+});
+</script>
+</html>
